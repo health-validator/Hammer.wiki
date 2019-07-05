@@ -2,7 +2,7 @@ Hammer includes both the .NET validator and the Java validator, latter of which 
 
 ## Shipping
 
-The Java validator is a fast-moving target that can break often, so to ensure a good user experience, Hammer ships the latest 'known working' version. We manually control the version by synchronising [upstream](https://github.com/hapifhir/org.hl7.fhir.core) with [our repository]((https://github.com/health-validator/org.hl7.fhir.core)).
+The Java validator is a fast-moving target that can break often, so to ensure a good user experience, Hammer ships the latest 'known working' version. We manually control the version by synchronising [upstream](https://github.com/hapifhir/org.hl7.fhir.core) with [our repository](https://github.com/health-validator/org.hl7.fhir.core).
 
 ## Fixes
 
